@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ورشة فيديو AI — اصنع فيديو إعلاني بالذكاء الاصطناعي</title>
+<meta name="description" content="دليل عملي بالعربي لصناعة فيديو إعلاني بالذكاء الاصطناعي من الموبايل: 8 وحدات، 30 برومبت جاهز، قوالب رسائل عملاء، وخطة تسعير. الدفع فودافون كاش.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f1115; --ink-2:#3a4150; --muted:#6b7280; --line:#e6e8ee;
+    --bg:#ffffff; --soft:#f5f6f9; --brand:#0f62fe; --brand-ink:#ffffff;
+    --accent:#12b76a; --warn:#b54708; --warn-bg:#fff6ed; --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  a{color:var(--brand);text-decoration:none}
+  h1,h2,h3{line-height:1.35;margin:0}
+  .brand{font-weight:800;letter-spacing:.5px;font-size:15px;color:var(--ink-2)}
+
+  /* hero */
+  header.hero{background:linear-gradient(180deg,#0b1020 0%,#141b2e 100%);color:#fff;padding:26px 0 34px}
+  header.hero .brand{color:#c9d3ea}
+  .hero-grid{display:grid;gap:22px;grid-template-columns:1fr}
+  .kicker{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+    color:#dbe4f8;font-size:13px;padding:5px 12px;border-radius:999px;margin:18px 0 14px}
+  h1{font-size:31px;font-weight:800;letter-spacing:-.3px}
+  h1 span{color:#8fb4ff}
+  .lede{color:#c3cde3;font-size:17px;margin:14px 0 0}
+  .price-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+    border-radius:var(--radius);padding:18px 20px}
+  .price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .price{font-size:38px;font-weight:800;color:#fff}
+  .price small{font-size:16px;font-weight:600;color:#c3cde3}
+  .old{color:#8e9bb5;text-decoration:line-through;font-size:18px}
+  .offer{color:#8ff0be;font-size:14px;margin-top:6px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    background:var(--accent);color:#04240f;font-weight:800;font-size:18px;
+    padding:16px 18px;border-radius:14px;margin-top:14px;border:0}
+  .btn:active{transform:translateY(1px)}
+  .btn.ghost{background:transparent;color:#dbe4f8;border:1px solid rgba(255,255,255,.25);font-weight:600;font-size:15px;margin-top:10px}
+  .micro{color:#9fb0cf;font-size:13px;text-align:center;margin:10px 0 0}
+
+  /* sections */
+  section{padding:38px 0;border-bottom:1px solid var(--line)}
+  section.soft{background:var(--soft)}
+  h2{font-size:24px;font-weight:800;margin-bottom:6px}
+  .sub{color:var(--muted);margin:6px 0 22px;font-size:15px}
+  ol.units{list-style:none;counter-reset:u;padding:0;margin:0;display:grid;gap:12px}
+  ol.units li{counter-increment:u;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:14px 16px;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
+  ol.units li::before{content:counter(u);display:grid;place-items:center;width:34px;height:34px;
+    border-radius:10px;background:#eaf0ff;color:var(--brand);font-weight:800;font-size:15px}
+  ol.units b{display:block;font-size:16px}
+  ol.units span{color:var(--ink-2);font-size:14.5px}
+  .cards{display:grid;gap:12px;grid-template-columns:1fr}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .card h3{font-size:16px;margin-bottom:4px}
+  .card p{margin:0;color:var(--ink-2);font-size:14.5px}
+  .badge{display:inline-block;font-size:12px;font-weight:700;color:#05603a;background:#e8f8ef;
+    border-radius:999px;padding:3px 10px;margin-bottom:8px}
+  ul.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  ul.checks li{padding-right:30px;position:relative;color:var(--ink-2)}
+  ul.checks li::before{content:"✓";position:absolute;right:0;top:0;color:var(--accent);font-weight:800}
+  ul.nos li::before{content:"×";color:#d92d20}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:38px 1fr;gap:14px;align-items:start}
+  .steps li::before{content:counter(s);width:38px;height:38px;border-radius:50%;background:var(--brand);
+    color:#fff;display:grid;place-items:center;font-weight:800}
+  .steps b{display:block}
+  .steps span{color:var(--ink-2);font-size:14.5px}
+  .pay{background:var(--warn-bg);border:1px solid #fed7aa;border-radius:14px;padding:14px 16px;margin-top:18px;color:#7a2e0e;font-size:14.5px}
+  .pay b{color:#7a2e0e}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;font-size:15.5px}
+  details p{margin:10px 0 0;color:var(--ink-2);font-size:14.5px}
+  footer{padding:34px 0 90px;color:var(--muted);font-size:14px}
+  footer .cta{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-bottom:18px}
+  footer .cta h3{font-size:19px;margin-bottom:6px;color:var(--ink)}
+  footer .cta p{margin:0 0 12px;color:var(--ink-2)}
+  .sticky{position:fixed;bottom:0;right:0;left:0;background:rgba(255,255,255,.96);
+    border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;align-items:center;z-index:50;
+    backdrop-filter:blur(8px)}
+  .sticky .p{font-weight:800;font-size:17px}
+  .sticky .p small{display:block;font-weight:600;color:var(--muted);font-size:12px}
+  .sticky a.btn{margin:0;flex:1;font-size:16px;padding:13px}
+  @media(min-width:760px){
+    header.hero{padding:34px 0 46px}
+    .hero-grid{grid-template-columns:1.25fr .9fr;align-items:center;gap:34px}
+    h1{font-size:42px}
+    .cards{grid-template-columns:1fr 1fr}
+    section{padding:52px 0}
+    h2{font-size:29px}
+    footer{padding-bottom:40px}
+    .sticky{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">VIZORA</div>
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">دليل عملي مكتوب + برومبتات وقوالب جاهزة</div>
+        <h1>اصنع فيديو إعلاني بالـ<span>AI</span> من موبايلك</h1>
+        <p class="lede">من الفكرة للفيديو النهائي، خطوة بخطوة بالعربي. الورشة بتعلّمك الأداة، البرومبت، الصوت، المونتاج، وإزاي تسعّر الشغل وتبيعه لعميل.</p>
+      </div>
+      <div class="price-box">
+        <div class="price-row">
+          <div class="price">199 <small>ج.م</small></div>
+          <div class="old">299 ج.م</div>
+        </div>
+        <div class="offer">عرض الإطلاق لحد 13 ديسمبر 2026</div>
+        <a class="btn" href="https://wa.me/201060616148">اطلب على واتساب</a>
+        <a class="btn ghost" href="#inside">شوف اللي جواها الأول</a>
+        <p class="micro">الدفع فودافون كاش — من غير كارت ولا حساب بنكي</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>اللي هتعمله في الورشة</h2>
+    <p class="sub">8 وحدات مرتبة، كل وحدة بتخلص بمهمة عملية تعملها بإيدك على فيديو واحد.</p>
+    <ol class="units">
+      <li><div><b>إيه اللي الـAI بيعمله فعلاً</b><span>حدود الأدوات الحالية، وإمتى الفيديو يتعمل AI وإمتى يحتاج تصوير أو موشن جرافيك.</span></div></li>
+      <li><div><b>اختيار الأداة الصح</b><span>Flow/Veo وMuse وKling وCapCut: كل أداة بتعمل إيه، والباقات المجانية بتسمح بكام ثانية في اليوم.</span></div></li>
+      <li><div><b>البرومبت اللي بيطلع نتيجة من أول مرة</b><span>صيغة الستة عناصر: الموضوع، الحركة، الكاميرا، الإضاءة، الستايل، المدة — بأمثلة عربي وإنجليزي.</span></div></li>
+      <li><div><b>تثبيت الشخصية والمنتج</b><span>إزاي تخلي نفس الشخص أو المنتج يظهر في أكتر من مشهد من غير ما يتغير شكله.</span></div></li>
+      <li><div><b>الصوت</b><span>تعليق صوتي عربي واضح، وموسيقى ومؤثرات من مصادر مسموح استخدامها تجارياً.</span></div></li>
+      <li><div><b>المونتاج في CapCut</b><span>تقطيع على الإيقاع، نص عربي مقروء، ترجمة، ومقاسات 9:16 و16:9 و1:1.</span></div></li>
+      <li><div><b>فيديو إعلاني 30 ثانية من الصفر</b><span>مثال كامل: بريف من عميل، سكريبت، مشاهد، صوت، تسليم — بكل الملفات.</span></div></li>
+      <li><div><b>التسعير والعرض على العملاء</b><span>3 باكدجات بأسعار السوق، ورسالة عرض ومتابعة وتسليم جاهزة تبعتها زي ما هي.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="soft" id="inside">
+  <div class="wrap">
+    <h2>اللي هيوصلك بعد التحويل</h2>
+    <p class="sub">ملفات جاهزة تفتحها على الموبايل أو تطبعها. الورشة مكتوبة — مش فيديوهات — وكل حاجة فيها مكتوب إزاي تنفذها.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="badge">المحتوى الأساسي</div>
+        <h3>دليل الورشة — PDF</h3>
+        <p>8 وحدات كاملة، بأمثلة وشاشات توضيحية ومهام عملية. تقرأه في ساعة وتنفّذ على فيديو واحد من أول يوم.</p>
+      </div>
+      <div class="card">
+        <div class="badge">جاهز للنسخ</div>
+        <h3>30 برومبت فيديو</h3>
+        <p>برومبتات مجرّبة لعربيات، عقارات، مطاعم، منتجات، وشخصيات — بالعربي والإنجليزي، مع مكان لكل متغير تغيّره.</p>
+      </div>
+      <div class="card">
+        <div class="badge">بيع وشراء</div>
+        <h3>5 قوالب رسائل عملاء</h3>
+        <p>أول رسالة، عرض سعر، متابعة، تعديلات، وتسليم نهائي — بنفس الأسلوب اللي بيقفل الشغل.</p>
+      </div>
+      <div class="card">
+        <div class="badge">تسعير</div>
+        <h3>خطة تسعير 3 باكدجات</h3>
+        <p>سعر لكل باكدج، إيه اللي داخل في كل واحدة، وإزاي ترد على «غالي» من غير ما تنزل بسعرك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>الورشة دي لمين</h2>
+    <p class="sub">ولو مش من دول، الأفضل متشتريهاش.</p>
+    <ul class="checks">
+      <li>صاحب بيزنس عايز فيديوهات إعلانية لمنتجه من غير ما يدفع لمونتير كل مرة.</li>
+      <li>فريلانسر عايز يضيف خدمة فيديو AI لخدماته ويسعّرها صح.</li>
+      <li>مونتير أو مصمم عايز يفهم أدوات الـAI ويدخلها في شغله.</li>
+      <li>حد بيبدأ من الصفر وعنده موبايل ونت، ومستعد ينفّذ مش بس يقرأ.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>مش محتاج</h2>
+    <ul class="checks nos">
+      <li>كارت فيزا أو حساب بنكي — الدفع فودافون كاش.</li>
+      <li>لابتوب قوي أو كارت شاشة — الموبايل مكفي.</li>
+      <li>خبرة سابقة في المونتاج أو الإنجليزي — الشرح بالعربي ومن الأول.</li>
+      <li>اشتراك مدفوع في أي أداة — الباقات المجانية مذكورة بالتفصيل.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>طريقة الطلب</h2>
+    <p class="sub">4 خطوات، والملفات توصلك في نفس اليوم.</p>
+    <ol class="steps">
+      <li><div><b>ابعت «عايز الورشة» على واتساب</b><span>هيوصلك رد فيه المبلغ ورقم محفظة فودافون كاش.</span></div></li>
+      <li><div><b>حوّل 199 ج.م على المحفظة</b><span>فودافون كاش: <b style="direction:ltr;display:inline-block">01018374804</b> — من تطبيقك أو من أي فرع، من غير رسوم إضافية عليك.</span></div></li>
+      <li><div><b>ابعت صورة التحويل</b><span>على نفس المحادثة، ومعاها إيميلك لو عايز الملفات على الإيميل.</span></div></li>
+      <li><div><b>استلم الملفات</b><span>دليل الورشة + البرومبتات + القوالب، خلال 24 ساعة من تأكيد التحويل.</span></div></li>
+    </ol>
+    <div class="pay">
+      <b>ملاحظة:</b> مفيش دفع أونلاين على الصفحة ومفيش بيانات كارت. التحويل على محفظة فودافون كاش <b style="direction:ltr;display:inline-block">01018374804</b>، وصورة التحويل بتروح على واتساب، والملفات بتروح على إيميلك أو على نفس المحادثة.
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>أسئلة بتتكرر</h2>
+    <details><summary>الورشة فيديوهات ولا مكتوبة؟</summary><p>مكتوبة. دليل PDF بيتقرأ على الموبايل أو يتطبع، ومعاه ملفات برومبتات وقوالب. مفيش فيديوهات مسجلة، والسعر متحدد على كده.</p></details>
+    <details><summary>أنا مبتدئ خالص — تنفعني؟</summary><p>تنفع لو عندك موبايل ونت ومستعد تجرب. الوحدة الأولى بتشرح من الصفر، وكل وحدة بعدها بمهمة صغيرة.</p></details>
+    <details><summary>محتاج أدوات مدفوعة؟</summary><p>لأ. الدليل بيشرح الباقات المجانية في كل أداة، وحدودها، وإمتى تحتاج تدفع لو الشغل كبر.</p></details>
+    <details><summary>هستلم إيه بالظبط مقابل 199؟</summary><p>دليل الورشة PDF، ملف 30 برومبت، 5 قوالب رسائل عملاء، وخطة تسعير 3 باكدجات. مفيش أي حاجة تانية غير المكتوب في الصفحة.</p></details>
+    <details><summary>لو عندي سؤال بعد ما استلمت؟</summary><p>ابعت على نفس رقم الواتساب وهنرد على أسئلة التنفيذ.</p></details>
+    <details><summary>بتقبل إيه في الدفع؟</summary><p>فودافون كاش فقط. مفيش كارت ولا PayPal ولا تحويل بنكي.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cta">
+      <h3>ابدأ بفيديو واحد الأسبوع ده</h3>
+      <p>199 ج.م بدل 299 لحد 13 ديسمبر. الملفات توصلك نفس اليوم.</p>
+      <a class="btn" href="https://wa.me/201060616148">اطلب على واتساب</a>
+    </div>
+    <div>VIZORA — محتوى وفيديو بالذكاء الاصطناعي</div>
+    <div>واتساب: 01060616148</div>
+    <div style="margin-top:8px;font-size:13px;color:#9aa3b2">الأسعار بالجنيه المصري. الصفحة دي بتتحدث لو تغيّر السعر أو المحتوى.</div>
+  </div>
+</footer>
+
+<div class="sticky">
+  <div class="p">199 ج.م<small>بدل 299 — عرض الإطلاق</small></div>
+  <a class="btn" href="https://wa.me/201060616148">اطلب دلوقتي</a>
+</div>
+
+</body>
+</html>
